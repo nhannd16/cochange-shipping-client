@@ -7,7 +7,7 @@ public class ShipmentClient {
     private final RestTemplate restTemplate = new RestTemplate();
 
     public String track(String shipmentId) {
-        return restTemplate.getForObject("http://shipping-api/api/v1/shipments/{id}", String.class, shipmentId) + "v1";
+        return restTemplate.getForObject("http://shipping-api/api/v1/shipments/{id}", String.class, shipmentId) + "v2";
     }
 
     public String cancel(String shipmentId) {
